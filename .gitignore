@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+tcp_simulation_data.csv
+tcp_cwnd.png
+.DS_Store
